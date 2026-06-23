@@ -8,7 +8,7 @@ let player ={
 //     console.log("hallo");
 //    }
 }
-player.sayhi();
+// player.sayhi();
 
 // array of cards 
 let cards=[];
