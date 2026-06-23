@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+    margin-bottom: 10px;
+}
+body{
+    background-color: darkgreen;
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    height: 100vh;
+    font-weight: 600;
+}
+h1{
+    color: goldenrod;
+    font-weight: 600;
+    
+}
+#message-el{
+  font-style: italic;
+}
+#start-game-btn ,#new-crad-btn{
+    color: #0a521d;
+    background-color: goldenrod;
+    width: 200px;
+    border: none;
+    padding: 10px 0px;
+    font-size: 16px;
+    font-weight: bolder;
+}
